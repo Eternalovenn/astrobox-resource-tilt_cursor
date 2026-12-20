@@ -49,7 +49,7 @@
   },
   "ext": {
     "canopusManager": {
-      "minVersion": "1.10"
+      "minVersion": "0.2.1"
     },
     "enableAstroBoxCreatorFeatures": true
   }
