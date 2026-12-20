@@ -36,9 +36,9 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "3.0.0",
-      "file_name": "downloads/tilt_cursor-3.0.0.canopus",
-      "versionCode": 30,
+      "version": "3.1.0",
+      "file_name": "downloads/tilt_cursor-3.1.0.canopus",
+      "versionCode": 31,
       "canopus": {
         "abi": 2,
         "targets": [
